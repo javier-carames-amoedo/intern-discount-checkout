@@ -1,6 +1,6 @@
 package com.example.checkout.domain;
 
-public record Product(String id, String name, String category, Money taxIncludedPrice) {
+public record Product(String id, String name, String category, Money price) {
     public Product {
         if (id == null || id.isBlank()) {
             throw new IllegalArgumentException("Product id is required");
@@ -11,7 +11,7 @@ public record Product(String id, String name, String category, Money taxIncluded
         if (category == null || category.isBlank()) {
             throw new IllegalArgumentException("Product category is required");
         }
-        if (taxIncludedPrice == null) {
+        if (price == null) {
             throw new IllegalArgumentException("Product price is required");
         }
     }
