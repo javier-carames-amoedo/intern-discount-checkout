@@ -1,0 +1,32 @@
+[
+  {
+    "category": "books",
+    "percent": 10,
+    "active": true
+  },
+  {
+    "category": "Home",
+    "percent": 15,
+    "active": true
+  },
+  {
+    "category": "home",
+    "percent": 5,
+    "active": true
+  },
+  {
+    "category": "grocery",
+    "percent": 20,
+    "active": false
+  },
+  {
+    "category": "books",
+    "percent": 150,
+    "active": true
+  },
+  {
+    "category": "office",
+    "percent": 33,
+    "active": true
+  }
+]

@@ -1,0 +1,12 @@
+[
+  {
+    "category": "books",
+    "percent": 10,
+    "active": true
+  },
+  {
+    "category": "grocery",
+    "percent": 40,
+    "active": false
+  }
+]
