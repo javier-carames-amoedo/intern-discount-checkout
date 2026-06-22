@@ -1,0 +1,14 @@
+[
+  {
+    "id": "book",
+    "name": "Book",
+    "category": "books",
+    "price": "10.00"
+  },
+  {
+    "id": "snack",
+    "name": "Snack",
+    "category": "grocery",
+    "price": "2.50"
+  }
+]
