@@ -1,0 +1,26 @@
+[
+  {
+    "id": "coffee-001",
+    "name": "Ground Coffee",
+    "category": "grocery",
+    "price": "8.99"
+  },
+  {
+    "id": "book-001",
+    "name": "Java Basics",
+    "category": "books",
+    "price": "24.50"
+  },
+  {
+    "id": "mug-001",
+    "name": "Ceramic Mug",
+    "category": "home",
+    "price": "12.00"
+  },
+  {
+    "id": "pen-001",
+    "name": "Pen",
+    "category": "office",
+    "price": "0.99"
+  }
+]
